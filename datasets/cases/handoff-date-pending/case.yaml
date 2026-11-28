@@ -1,0 +1,36 @@
+id: handoff-date-pending
+version: 1
+title: 交接日期待确认
+data_origin: synthetic
+timezone: Asia/Singapore
+roles:
+  - id: coordinator
+    name: 林晴
+    role: 项目协调人
+  - id: business-owner
+    name: 周衡
+    role: 业务负责人
+  - id: operations-lead
+    name: 沈遥
+    role: 运营验收负责人
+sources:
+  - id: CHAT-01
+    type: chat
+    path: sources/01-chat.md
+    recorded_at: "2026-11-23T10:00:00+08:00"
+    visible_to: [coordinator, business-owner, operations-lead]
+  - id: DOC-01
+    type: document
+    path: sources/02-acceptance-checklist.md
+    recorded_at: "2026-11-24T14:00:00+08:00"
+    visible_to: [coordinator, operations-lead]
+  - id: MEET-01
+    type: meeting_summary
+    path: sources/03-meeting-summary.md
+    recorded_at: "2026-11-25T10:30:00+08:00"
+    visible_to: [coordinator, operations-lead]
+  - id: MAIL-01
+    type: email
+    path: sources/04-incoming-email.md
+    recorded_at: "2026-11-25T11:15:00+08:00"
+    visible_to: [coordinator, business-owner]
