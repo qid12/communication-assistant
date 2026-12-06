@@ -1,0 +1,222 @@
+id: hengyue-delivery-payment
+version: 2  # v2：删去资料中的自我提示，加长 MDF 政策，新增 5 份干扰资料
+title: 恒岳项目交付与回款
+data_origin: synthetic
+timezone: Asia/Shanghai
+status: pilot  # 试点只含第 0–2 幕
+default_language: zh-CN
+roles:
+  - id: gm
+    name: 程以衡
+    org: 塔风软件
+    role: 中国区总经理
+  - id: sales-director
+    name: 罗振
+    org: 塔风软件
+    role: 行业方案总监
+  - id: finance
+    name: 周婧
+    org: 塔风软件
+    role: 财务经理
+  - id: apac
+    name: Malcolm Hale
+    org: 塔风软件
+    role: 亚太区总裁
+  - id: new-hire
+    name: 吴嘉禾
+    org: 启澜信息（7 月 23 日起塔风软件）
+    role: 现场支持（7 月 23 日起销售助理）
+  - id: client-pm
+    name: 何书瑶
+    org: 恒岳装备集团
+    role: 软件工程领导小组常务副组长
+  - id: client-cfo
+    name: 秦立峰
+    org: 恒岳装备集团
+    role: 副总经理兼总会计师
+  - id: client-it
+    name: 廖志远
+    org: 恒岳装备集团
+    role: 信息中心主任
+  - id: integrator-ceo
+    name: 樊启明
+    org: 启澜信息
+    role: 董事长兼总经理
+  - id: integrator-acct
+    name: 吕红
+    org: 启澜信息
+    role: 会计
+sources:
+  # 第 0 幕 · 背景
+  - id: DOC-01
+    type: document
+    path: sources/00-background/DOC-01-org-directory.md
+    recorded_at: "2026-06-01T09:00:00+08:00"
+    visible_to: [gm, sales-director, finance, apac, new-hire]
+  - id: DOC-02
+    type: document
+    path: sources/00-background/DOC-02-subcontract-terms.md
+    recorded_at: "2026-04-15T16:00:00+08:00"
+    visible_to: [gm, sales-director, finance, apac, integrator-ceo, integrator-acct]
+  - id: DOC-03
+    type: document
+    path: sources/00-background/DOC-03-general-contract-milestones.md
+    recorded_at: "2026-04-20T10:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, integrator-ceo]
+  - id: DOC-04
+    type: document
+    path: sources/00-background/DOC-04-mdf-policy.md
+    recorded_at: "2026-01-05T09:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, finance, apac]
+  - id: MAIL-01
+    type: email
+    path: sources/00-background/MAIL-01-trial-expiry-notice.md
+    recorded_at: "2026-07-01T09:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, finance]
+  # 第 1 幕 · 实施
+  - id: MEET-01
+    type: meeting_summary
+    path: sources/01-implementation/MEET-01-weekly-0629.md
+    recorded_at: "2026-06-29T17:30:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-it, integrator-ceo, new-hire]
+  - id: MAIL-02
+    type: email
+    path: sources/01-implementation/MAIL-02-invoice-p2.md
+    recorded_at: "2026-06-30T15:20:00+08:00"
+    visible_to: [gm, finance, integrator-ceo, integrator-acct]
+  - id: CHAT-01
+    type: chat
+    path: sources/01-implementation/CHAT-01-project-group.md
+    recorded_at: "2026-07-10T18:40:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-it, integrator-ceo, new-hire]
+  - id: CHAT-02
+    type: chat
+    path: sources/01-implementation/CHAT-02-cheng-he-0708.md
+    recorded_at: "2026-07-08T17:05:00+08:00"
+    visible_to: [gm, client-pm]
+  - id: MAIL-03
+    type: email
+    path: sources/01-implementation/MAIL-03-apac-q3-priorities.md
+    recorded_at: "2026-07-10T08:15:00+08:00"
+    language: en
+    visible_to: [gm, apac]
+  - id: MAIL-09
+    type: email
+    path: sources/01-implementation/MAIL-09-honglian-pricing-and-mdf.md
+    recorded_at: "2026-07-09T16:45:00+08:00"
+    visible_to: [gm, sales-director, finance]
+  - id: DOC-08
+    type: document
+    path: sources/01-implementation/DOC-08-hengyue-weekly-w28.md
+    recorded_at: "2026-07-10T18:00:00+08:00"
+    visible_to: [gm, sales-director]
+  - id: CHAT-07
+    type: chat
+    path: sources/01-implementation/CHAT-07-tw-mgmt-group-0706.md
+    recorded_at: "2026-07-10T19:00:00+08:00"
+    visible_to: [gm, sales-director, finance]
+  # 第 2 幕 · 回款危机
+  - id: MEMO-01
+    type: voice_memo
+    path: sources/02-payment/MEMO-01-cheng-voice-memo-0711.md
+    recorded_at: "2026-07-11T15:42:00+08:00"
+    visible_to: [gm]
+  - id: CHAT-03
+    type: chat
+    path: sources/02-payment/CHAT-03-cheng-he-0711.md
+    recorded_at: "2026-07-11T16:20:00+08:00"
+    visible_to: [gm, client-pm]
+  - id: NOTE-01
+    type: personal_notes
+    path: sources/02-payment/NOTE-01-cheng-notes-cafe.md
+    recorded_at: "2026-07-11T22:10:00+08:00"
+    visible_to: [gm]
+  - id: TRANS-01
+    type: one_on_one_transcript
+    path: sources/02-payment/TRANS-01-cheng-luo-1on1-0713.md
+    recorded_at: "2026-07-13T10:05:00+08:00"
+    visible_to: [gm, sales-director]
+  - id: CHAT-04
+    type: chat
+    path: sources/02-payment/CHAT-04-cheng-he-0713.md
+    recorded_at: "2026-07-13T11:40:00+08:00"
+    visible_to: [gm, client-pm]
+  - id: DOC-05
+    type: document
+    path: sources/02-payment/DOC-05-supplement-draft-v1.md
+    recorded_at: "2026-07-13T16:30:00+08:00"
+    visible_to: [gm, sales-director, client-pm]
+  - id: MAIL-04
+    type: email
+    path: sources/02-payment/MAIL-04-finance-ar-mdf.md
+    recorded_at: "2026-07-13T18:20:00+08:00"
+    visible_to: [gm, finance]
+  - id: MAIL-10
+    type: email
+    path: sources/02-payment/MAIL-10-liao-license-question.md
+    recorded_at: "2026-07-14T08:10:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-it]
+  - id: CHAT-05
+    type: chat
+    path: sources/02-payment/CHAT-05-fan-to-cheng-0714.md
+    recorded_at: "2026-07-14T08:47:00+08:00"
+    visible_to: [gm, integrator-ceo]
+  - id: MEET-02
+    type: meeting_summary
+    path: sources/02-payment/MEET-02-tripartite-0715.md
+    recorded_at: "2026-07-15T12:00:00+08:00"
+    visible_to: [gm, client-pm, client-cfo, integrator-ceo]
+  - id: CHAT-06
+    type: chat
+    path: sources/02-payment/CHAT-06-cheng-fan-0715.md
+    recorded_at: "2026-07-15T21:30:00+08:00"
+    visible_to: [gm, integrator-ceo]
+  - id: DOC-06
+    type: document
+    path: sources/02-payment/DOC-06-supplement-draft-v2.md
+    recorded_at: "2026-07-16T14:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, integrator-ceo]
+  - id: CHAT-08
+    type: chat
+    path: sources/02-payment/CHAT-08-tw-mgmt-group-0713.md
+    recorded_at: "2026-07-16T17:30:00+08:00"
+    visible_to: [gm, sales-director, finance]
+  - id: TRANS-02
+    type: call_transcript
+    path: sources/02-payment/TRANS-02-cheng-malcolm-call-0717.md
+    recorded_at: "2026-07-17T09:05:00+08:00"
+    language: en
+    visible_to: [gm, apac]
+  - id: MAIL-05
+    type: email
+    path: sources/02-payment/MAIL-05-mdf-request-0717.md
+    recorded_at: "2026-07-17T17:40:00+08:00"
+    visible_to: [gm, finance, apac]
+  - id: DOC-07
+    type: document
+    path: sources/02-payment/DOC-07-signed-agreements-0720.md
+    recorded_at: "2026-07-20T18:00:00+08:00"
+    visible_to: [gm, finance, integrator-ceo]
+  - id: MAIL-06
+    type: email
+    path: sources/02-payment/MAIL-06-hengyue-payment-notice.md
+    recorded_at: "2026-07-22T14:30:00+08:00"
+    visible_to: [gm, finance, client-pm, integrator-ceo]
+  - id: MAIL-07
+    type: email
+    path: sources/02-payment/MAIL-07-offer-wu.md
+    recorded_at: "2026-07-22T11:00:00+08:00"
+    visible_to: [gm, new-hire]
+  - id: TRANS-03
+    type: one_on_one_transcript
+    path: sources/02-payment/TRANS-03-cheng-wu-onboarding-0723.md
+    recorded_at: "2026-07-23T10:40:00+08:00"
+    visible_to: [gm, new-hire]
+  - id: MAIL-08
+    type: email
+    path: sources/02-payment/MAIL-08-production-license.md
+    recorded_at: "2026-07-24T10:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, client-pm, client-it]

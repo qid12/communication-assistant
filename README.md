@@ -17,6 +17,7 @@
 | [evals](evals/) | 测试题、评分规则和批次记录 |
 | [business](business/) | 可公开发布的项目介绍和演示材料 |
 | [docs](docs/) | 项目路线图、格式约定和公开的设计决策 |
+| [scripts](scripts/) | 案例一致性检查（`check_case.py`）和测试输入组装（`build_prompt.py`） |
 
 ## 试走一遍示例
 
