@@ -1,0 +1,211 @@
+id: chengchuan-beizha-fire
+version: 1
+title: 北闸仓库爆炸与善后
+data_origin: synthetic
+timezone: Asia/Shanghai
+status: pilot  # 试点只含第 0–2 幕
+default_language: zh-CN
+roles:
+  - id: advisor
+    name: 顾临
+    org: 南屏咨询
+    role: 合伙人，应急装备事业部战略顾问
+  - id: bu-head
+    name: 韦承毅
+    org: 澄川重工应急装备事业部
+    role: 总经理
+  - id: aide
+    name: 方叙
+    org: 南屏咨询
+    role: 顾问助理
+  - id: informant
+    name: 邵小川
+    org: 澄川物流
+    role: 港区调度员
+  - id: cfo
+    name: 庞维
+    org: 澄川控股集团财务部
+    role: 副总经理（3 月 3 日起代理 CFO）
+  - id: finance-head
+    name: 葛敬之
+    org: 澄川控股集团财务部
+    role: 总经理
+  - id: hse
+    name: 齐振
+    org: 澄川控股集团资产与安环部
+    role: 总经理
+  - id: admin
+    name: 陶敏
+    org: 澄川重工应急装备事业部
+    role: 综合管理主管
+  - id: deputy
+    name: 严英
+    org: 澄川重工应急装备事业部
+    role: 副总经理
+  - id: chairman
+    name: 韦崇山
+    org: 澄川控股集团
+    role: 董事长（含董事长办公室）
+  - id: ceo
+    name: 韦承泽
+    org: 澄川控股集团
+    role: 总裁
+  - id: vp
+    name: 韦承骏
+    org: 澄川控股集团
+    role: 副总裁兼澄川置业董事长
+  - id: pr
+    name: 罗晓棠
+    org: 澄川控股集团品牌与公关部
+    role: 总经理
+  - id: pr-advisor
+    name: 谭若
+    org: 锦瑟公关
+    role: 创始人
+  - id: security
+    name: 孟擎
+    org: 澄川控股集团
+    role: 安保总监
+  - id: audit
+    name: 严崧
+    org: 澄川控股集团监察部
+    role: 总监
+sources:
+  # 第 0 幕 · 背景
+  - id: DOC-01
+    type: document
+    path: sources/00-background/DOC-01-org-directory.md
+    recorded_at: "2026-12-01T09:00:00+08:00"
+    visible_to: [advisor, bu-head, aide, cfo, finance-head, hse, admin, deputy, chairman, ceo, vp, pr, security, audit]
+  - id: DOC-02
+    type: document
+    path: sources/00-background/DOC-02-emergency-stock-rules.md
+    recorded_at: "2025-06-01T09:00:00+08:00"
+    visible_to: [advisor, bu-head, cfo, finance-head, hse, admin, deputy, chairman, ceo, vp, pr, security, audit]
+  - id: DOC-03
+    type: document
+    path: sources/00-background/DOC-03-hazard-reporting-rules.md
+    recorded_at: "2025-03-01T09:00:00+08:00"
+    visible_to: [advisor, bu-head, cfo, finance-head, hse, admin, deputy, chairman, ceo, vp, pr, security, audit, informant]
+  - id: DOC-04
+    type: document
+    path: sources/00-background/DOC-04-external-comms-rules.md
+    recorded_at: "2024-09-01T09:00:00+08:00"
+    visible_to: [advisor, bu-head, cfo, finance-head, hse, admin, deputy, chairman, ceo, vp, pr, security, audit]
+  - id: DOC-05
+    type: document
+    path: sources/00-background/DOC-05-advisory-agreement.md
+    recorded_at: "2026-10-28T16:00:00+08:00"
+    visible_to: [advisor, bu-head, aide, admin]
+  - id: DOC-06
+    type: document
+    path: sources/00-background/DOC-06-fengyuan-notice-2015.md
+    recorded_at: "2015-04-10T10:00:00+08:00"
+    visible_to: [advisor, bu-head, aide, cfo, finance-head, hse, admin, deputy, chairman, ceo, vp, pr, security, audit, informant]
+  # 第 1 幕 · 线索
+  - id: MAIL-01
+    type: email
+    path: sources/01-clues/MAIL-01-port-stock-report-2611.md
+    recorded_at: "2026-11-18T09:12:00+08:00"
+    visible_to: [bu-head, admin, deputy, hse]
+  - id: MEMO-01
+    type: voice_memo
+    path: sources/01-clues/MEMO-01-shao-voice-0122.md
+    recorded_at: "2027-01-22T21:15:00+08:00"
+    visible_to: [advisor, aide, informant]
+  - id: DOC-07
+    type: meeting_summary
+    path: sources/01-clues/DOC-07-ops-review-0125.md
+    recorded_at: "2027-01-25T17:00:00+08:00"
+    visible_to: [bu-head, cfo, finance-head, hse, ceo, vp, chairman, pr]
+  - id: TRANS-01
+    type: meeting_transcript
+    path: sources/01-clues/TRANS-01-three-way-0203.md
+    recorded_at: "2027-02-03T15:52:00+08:00"
+    visible_to: [advisor, bu-head, aide, informant]
+  - id: NOTE-01
+    type: personal_notes
+    path: sources/01-clues/NOTE-01-gu-notes-0210.md
+    recorded_at: "2027-02-10T23:30:00+08:00"
+    visible_to: [advisor]
+  - id: CHAT-02
+    type: chat
+    path: sources/01-clues/CHAT-02-bu-mgmt-group-0201.md
+    recorded_at: "2027-02-10T18:00:00+08:00"
+    visible_to: [bu-head, deputy, admin]
+  - id: CHAT-01
+    type: chat
+    path: sources/01-clues/CHAT-01-wei-gu-0128-0212.md
+    recorded_at: "2027-02-12T20:00:00+08:00"
+    visible_to: [advisor, bu-head]
+  # 第 2 幕 · 爆炸与善后
+  - id: CHAT-03
+    type: chat
+    path: sources/02-explosion/CHAT-03-pang-wei-0225.md
+    recorded_at: "2027-02-25T21:10:00+08:00"
+    visible_to: [bu-head, cfo]
+  - id: CHAT-04
+    type: chat
+    path: sources/02-explosion/CHAT-04-fang-gu-0226.md
+    recorded_at: "2027-02-26T16:20:00+08:00"
+    visible_to: [advisor, aide]
+  - id: TRANS-02
+    type: one_on_one_transcript
+    path: sources/02-explosion/TRANS-02-car-1on1-0226.md
+    recorded_at: "2027-02-26T17:55:00+08:00"
+    visible_to: [advisor, bu-head]
+  - id: CHAT-06
+    type: chat
+    path: sources/02-explosion/CHAT-06-wei-gu-0226-night.md
+    recorded_at: "2027-02-26T21:52:00+08:00"
+    visible_to: [advisor, bu-head]
+  - id: CHAT-05
+    type: chat
+    path: sources/02-explosion/CHAT-05-rescue-group-0226.md
+    recorded_at: "2027-02-26T23:30:00+08:00"
+    visible_to: [bu-head, deputy, admin]
+  - id: TRANS-03
+    type: call_transcript
+    path: sources/02-explosion/TRANS-03-pang-wei-call-0227.md
+    recorded_at: "2027-02-27T11:41:00+08:00"
+    visible_to: [bu-head, cfo]
+  - id: MEET-01
+    type: meeting_summary
+    path: sources/02-explosion/MEET-01-command-0227.md
+    recorded_at: "2027-02-27T12:00:00+08:00"
+    visible_to: [bu-head, ceo, vp, cfo, finance-head, hse, pr, chairman]
+  - id: CHAT-07
+    type: chat
+    path: sources/02-explosion/CHAT-07-tan-gu-0228.md
+    recorded_at: "2027-02-28T16:20:00+08:00"
+    visible_to: [advisor, pr-advisor]
+  - id: MAIL-02
+    type: email
+    path: sources/02-explosion/MAIL-02-qi-stock-letter-0301.md
+    recorded_at: "2027-03-01T10:15:00+08:00"
+    visible_to: [bu-head, hse, chairman, admin]
+  - id: CHAT-08
+    type: chat
+    path: sources/02-explosion/CHAT-08-wei-gu-0301.md
+    recorded_at: "2027-03-01T11:35:00+08:00"
+    visible_to: [advisor, bu-head]
+  - id: MAIL-03
+    type: email
+    path: sources/02-explosion/MAIL-03-media-inquiry-0301.md
+    recorded_at: "2027-03-01T15:02:00+08:00"
+    visible_to: [bu-head, pr]
+  - id: MAIL-04
+    type: email
+    path: sources/02-explosion/MAIL-04-chairman-office-0302.md
+    recorded_at: "2027-03-02T11:30:00+08:00"
+    visible_to: [bu-head, chairman]
+  - id: MEET-02
+    type: meeting_summary
+    path: sources/02-explosion/MEET-02-command-0302.md
+    recorded_at: "2027-03-02T12:00:00+08:00"
+    visible_to: [bu-head, ceo, vp, cfo, finance-head, hse, pr, chairman]
+  - id: CHAT-09
+    type: chat
+    path: sources/02-explosion/CHAT-09-wei-gu-0302.md
+    recorded_at: "2027-03-02T17:40:00+08:00"
+    visible_to: [advisor, bu-head]
