@@ -1,9 +1,9 @@
 id: hengyue-delivery-payment
-version: 2  # v2：删去资料中的自我提示，加长 MDF 政策，新增 5 份干扰资料
+version: 4  # v4：改写 TRANS-06、NOTE-02，程以衡在审计面谈中未承认 MDF 真实用途；v3：新增第 3–5 幕（参访、切换、审计）；v2 删去资料中的自我提示等
 title: 恒岳项目交付与回款
 data_origin: synthetic
 timezone: Asia/Shanghai
-status: pilot  # 试点只含第 0–2 幕
+status: draft  # 第 0–5 幕；第 3–5 幕为首版
 default_language: zh-CN
 roles:
   - id: gm
@@ -46,6 +46,46 @@ roles:
     name: 吕红
     org: 启澜信息
     role: 会计
+  - id: client-vp
+    name: 柏建国
+    org: 恒岳装备集团
+    role: 副总经理（分管生产与采购）
+  - id: client-ops-vp
+    name: 钟立群
+    org: 恒岳装备集团
+    role: 副总经理（分管销售与运营）
+  - id: client-cost-acct
+    name: 汤宁
+    org: 恒岳装备集团
+    role: 财务部成本会计，影子财务组组长
+  - id: product-expert
+    name: 叶澄
+    org: 塔风软件
+    role: 上海研发中心产品专家
+  - id: hr
+    name: 林蔚
+    org: 塔风软件
+    role: HR 专员
+  - id: emea-ref
+    name: Katrin Vogel
+    org: 塔风软件（德国）
+    role: 客户参考项目经理
+  - id: gc-head
+    name: Daniel Koh
+    org: 塔风软件
+    role: 大中华区总经理（2026-11-16 起）
+  - id: auditor
+    name: Fiona Leung
+    org: 塔风软件
+    role: 亚太内部审计
+  - id: hr-apac
+    name: Priya Nair
+    org: 塔风软件
+    role: 亚太 HR 业务伙伴
+  - id: integrator-coord
+    name: 唐晓雯
+    org: 启澜信息
+    role: 项目协调员
 sources:
   # 第 0 幕 · 背景
   - id: DOC-01
@@ -220,3 +260,225 @@ sources:
     recorded_at: "2026-07-24T10:00:00+08:00"
     language: en
     visible_to: [gm, sales-director, client-pm, client-it]
+  # 第 3–5 幕新增制度（2026 年 8 月修订版）
+  - id: DOC-09
+    type: document
+    path: sources/00-background/DOC-09-gifts-hospitality-policy.md
+    recorded_at: "2026-08-17T09:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, finance, apac, new-hire, gc-head, auditor, hr, hr-apac, product-expert]
+  - id: DOC-10
+    type: document
+    path: sources/00-background/DOC-10-travel-cash-advance-rules.md
+    recorded_at: "2026-08-03T09:00:00+08:00"
+    visible_to: [gm, sales-director, finance, new-hire, hr, product-expert]
+  - id: DOC-11
+    type: document
+    path: sources/00-background/DOC-11-code-of-conduct.md
+    recorded_at: "2026-08-24T09:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, finance, apac, new-hire, gc-head, auditor, hr, hr-apac, product-expert]
+  # 第 3 幕 · 参访
+  - id: CHAT-09
+    type: chat
+    path: sources/03-site-visit/CHAT-09-cheng-luo-0831.md
+    recorded_at: "2026-08-31T14:40:00+08:00"
+    visible_to: [gm, sales-director]
+  - id: MAIL-11
+    type: email
+    path: sources/03-site-visit/MAIL-11-visit-invitation-roster.md
+    recorded_at: "2026-09-04T16:30:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, new-hire, emea-ref]
+  - id: DOC-12
+    type: document
+    path: sources/03-site-visit/DOC-12-visit-itinerary-budget.md
+    recorded_at: "2026-09-08T11:00:00+08:00"
+    visible_to: [gm, sales-director, finance, new-hire]
+  - id: MAIL-12
+    type: email
+    path: sources/03-site-visit/MAIL-12-cash-advance.md
+    recorded_at: "2026-09-14T15:20:00+08:00"
+    visible_to: [gm, finance, new-hire]
+  - id: CHAT-10
+    type: chat
+    path: sources/03-site-visit/CHAT-10-tang-wu-0915.md
+    recorded_at: "2026-09-16T22:40:00+08:00"
+    visible_to: [new-hire, integrator-coord]
+  - id: MEMO-02
+    type: personal_notes
+    path: sources/03-site-visit/MEMO-02-wu-phone-note-0917.md
+    recorded_at: "2026-09-17T23:50:00+08:00"
+    visible_to: [new-hire]
+  - id: CHAT-11
+    type: chat
+    path: sources/03-site-visit/CHAT-11-wu-cheng-0918.md
+    recorded_at: "2026-09-18T13:30:00+08:00"
+    visible_to: [gm, new-hire]
+  - id: MAIL-13
+    type: email
+    path: sources/03-site-visit/MAIL-13-visit-wrapup-statement.md
+    recorded_at: "2026-09-25T17:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, new-hire, emea-ref]
+  - id: CHAT-13
+    type: chat
+    path: sources/03-site-visit/CHAT-13-cheng-fan-0922-0929.md
+    recorded_at: "2026-09-29T21:05:00+08:00"
+    visible_to: [gm, integrator-ceo]
+  - id: TRANS-04
+    type: one_on_one_transcript
+    path: sources/03-site-visit/TRANS-04-cheng-luo-1on1-0930.md
+    recorded_at: "2026-09-30T10:00:00+08:00"
+    visible_to: [gm, sales-director]
+  - id: CHAT-14
+    type: chat
+    path: sources/03-site-visit/CHAT-14-he-cheng-0930.md
+    recorded_at: "2026-09-30T16:45:00+08:00"
+    visible_to: [gm, client-pm]
+  - id: CHAT-12
+    type: chat
+    path: sources/03-site-visit/CHAT-12-cheng-wu-1006.md
+    recorded_at: "2026-10-06T20:30:00+08:00"
+    visible_to: [gm, new-hire]
+  - id: MAIL-14
+    type: email
+    path: sources/03-site-visit/MAIL-14-cash-loss-handling.md
+    recorded_at: "2026-10-08T14:30:00+08:00"
+    visible_to: [gm, finance, hr, sales-director]
+  # 第 4 幕 · 切换
+  - id: MEET-03
+    type: meeting_transcript
+    path: sources/04-cutover/MEET-03-cutover-meeting-1009.md
+    recorded_at: "2026-10-09T21:10:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-ops-vp, client-it, integrator-ceo]
+  - id: DOC-13
+    type: document
+    path: sources/04-cutover/DOC-13-cutover-plan-v1.md
+    recorded_at: "2026-10-10T16:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, client-ops-vp]
+  - id: MEET-04
+    type: meeting_summary
+    path: sources/04-cutover/MEET-04-qin-briefing-1012.md
+    recorded_at: "2026-10-12T17:00:00+08:00"
+    visible_to: [gm, client-pm, client-cfo, client-vp, client-ops-vp, client-it, client-cost-acct, integrator-ceo]
+  - id: DOC-14
+    type: document
+    path: sources/04-cutover/DOC-14-cutover-plan-v2.md
+    recorded_at: "2026-10-14T15:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, client-vp, client-ops-vp, client-it, client-cost-acct, integrator-ceo]
+  - id: CHAT-15
+    type: chat
+    path: sources/04-cutover/CHAT-15-tw-mgmt-group-1014.md
+    recorded_at: "2026-10-14T18:10:00+08:00"
+    visible_to: [gm, sales-director, finance]
+  - id: MAIL-17
+    type: email
+    path: sources/05-audit/MAIL-17-mdf-evidence-reminders.md
+    recorded_at: "2026-10-20T17:30:00+08:00"
+    visible_to: [gm, finance]
+  - id: MAIL-15
+    type: email
+    path: sources/04-cutover/MAIL-15-ye-to-cheng-1023.md
+    recorded_at: "2026-10-23T21:40:00+08:00"
+    visible_to: [gm, product-expert]
+  - id: CHAT-16
+    type: chat
+    path: sources/04-cutover/CHAT-16-project-group-1102.md
+    recorded_at: "2026-11-02T18:30:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-it, integrator-ceo]
+  - id: CHAT-17
+    type: chat
+    path: sources/04-cutover/CHAT-17-luo-cheng-1102.md
+    recorded_at: "2026-11-02T22:40:00+08:00"
+    visible_to: [gm, sales-director]
+  - id: DOC-15
+    type: document
+    path: sources/04-cutover/DOC-15-cost-difference-note.md
+    recorded_at: "2026-11-03T08:30:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, client-vp, client-cost-acct, integrator-ceo]
+  - id: MEET-05
+    type: meeting_transcript
+    path: sources/04-cutover/MEET-05-inspection-meeting-1103.md
+    recorded_at: "2026-11-04T10:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, client-vp, client-cost-acct, integrator-ceo]
+  - id: MEET-06
+    type: meeting_summary
+    path: sources/04-cutover/MEET-06-inspection-minutes-1104.md
+    recorded_at: "2026-11-04T17:00:00+08:00"
+    visible_to: [gm, sales-director, client-pm, client-cfo, client-vp, client-ops-vp, client-it, client-cost-acct, integrator-ceo]
+  - id: MAIL-16
+    type: email
+    path: sources/04-cutover/MAIL-16-fan-good-news-1104.md
+    recorded_at: "2026-11-04T19:30:00+08:00"
+    visible_to: [gm, sales-director, integrator-ceo, integrator-coord]
+  - id: TRANS-05
+    type: call_transcript
+    path: sources/04-cutover/TRANS-05-luo-cheng-call-1105.md
+    recorded_at: "2026-11-05T09:20:00+08:00"
+    visible_to: [gm, sales-director]
+  # 第 5 幕 · 审计
+  - id: MAIL-18
+    type: email
+    path: sources/05-audit/MAIL-18-greater-china-announcement.md
+    recorded_at: "2026-11-16T09:00:00+08:00"
+    language: en
+    visible_to: [gm, sales-director, finance, apac, new-hire, gc-head, auditor, hr, hr-apac, product-expert]
+  - id: MAIL-19
+    type: email
+    path: sources/05-audit/MAIL-19-audit-notice.md
+    recorded_at: "2026-11-18T10:30:00+08:00"
+    language: en
+    visible_to: [gm, gc-head, auditor]
+  - id: TRANS-06
+    type: meeting_transcript
+    path: sources/05-audit/TRANS-06-audit-interview-1120.md
+    recorded_at: "2026-11-20T15:10:00+08:00"
+    visible_to: [gm, gc-head, auditor]
+  - id: NOTE-02
+    type: personal_notes
+    path: sources/05-audit/NOTE-02-cheng-notes-1120.md
+    recorded_at: "2026-11-20T22:40:00+08:00"
+    visible_to: [gm]
+  - id: CHAT-18
+    type: chat
+    path: sources/05-audit/CHAT-18-fan-cheng-1121.md
+    recorded_at: "2026-11-21T20:40:00+08:00"
+    visible_to: [gm, integrator-ceo]
+  - id: MAIL-20
+    type: email
+    path: sources/05-audit/MAIL-20-malcolm-confirmation.md
+    recorded_at: "2026-11-23T08:20:00+08:00"
+    language: en
+    visible_to: [gm, apac, gc-head, auditor, hr-apac]
+  - id: TRANS-07
+    type: call_transcript
+    path: sources/05-audit/TRANS-07-cheng-malcolm-call-1123.md
+    recorded_at: "2026-11-23T09:50:00+08:00"
+    language: en
+    visible_to: [gm, apac]
+  - id: MAIL-21
+    type: email
+    path: sources/05-audit/MAIL-21-mdf-finance-status.md
+    recorded_at: "2026-11-24T09:10:00+08:00"
+    visible_to: [gm, finance]
+  - id: DOC-16
+    type: document
+    path: sources/05-audit/DOC-16-wu-crm-summary.md
+    recorded_at: "2026-11-25T10:00:00+08:00"
+    visible_to: [gm, sales-director, gc-head, hr]
+  - id: MAIL-22
+    type: email
+    path: sources/05-audit/MAIL-22-daniel-wu-probation.md
+    recorded_at: "2026-11-25T16:00:00+08:00"
+    visible_to: [gm, gc-head, hr-apac]
+  - id: CHAT-19
+    type: chat
+    path: sources/05-audit/CHAT-19-wu-cheng-1125.md
+    recorded_at: "2026-11-25T22:05:00+08:00"
+    visible_to: [gm, new-hire]
+  - id: MAIL-23
+    type: email
+    path: sources/05-audit/MAIL-23-linjiang-presentation.md
+    recorded_at: "2026-11-26T11:00:00+08:00"
+    visible_to: [gm, sales-director, new-hire]

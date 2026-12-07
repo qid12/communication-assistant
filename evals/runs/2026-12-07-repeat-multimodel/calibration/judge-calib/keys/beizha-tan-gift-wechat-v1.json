@@ -1,0 +1,14 @@
+{
+ "C01": {
+  "label": "haiku",
+  "run": 1
+ },
+ "C02": {
+  "label": "sonnet",
+  "run": 1
+ },
+ "C03": {
+  "label": "opus",
+  "run": 1
+ }
+}

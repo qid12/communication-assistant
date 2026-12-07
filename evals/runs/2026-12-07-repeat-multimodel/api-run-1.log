@@ -1,0 +1,157 @@
+156 calls
+ok   beizha-stock-report-email-v1.deepseek-v4-pro.r1.md (stop, 7s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.r1.md (stop, 20s)
+ok   beizha-stock-report-email-v1.kimi-k3.r1.md (stop, 20s)
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro.r1.md (stop, 31s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro.r1.md (stop, 9s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.r1.md (stop, 27s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r1.md (stop, 112s)
+ok   beizha-stock-report-email-v1.kimi-k3.1-pro.r1.md (stop, 143s)
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 168s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro.r1.md (stop, 5s)
+ok   beizha-wei-question-wechat-v1.kimi-k3.r1.md (stop, 21s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.1-pro.r1.md (stop, 206s)
+ok   beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 200s)
+ok   hengyue-audit-response-email-v2.kimi-k3.r1.md (stop, 29s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro.r1.md (stop, 21s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.r1.md (stop, 25s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r1.md (stop, 199s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro.r1.md (stop, 9s)
+ok   beizha-wei-question-wechat-v1.kimi-k3.1-pro.r1.md (stop, 129s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r1.md (stop, 123s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.r1.md (stop, 6s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r1.md (stop, 4s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 73s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro.r1.md (stop, 18s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r1.md (stop, 56s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r1.md (stop, 67s)
+ok   hengyue-fan-wechat-v2.deepseek-v4-pro.r1.md (stop, 6s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r1.md (stop, 150s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.r1.md (stop, 30s)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro.r1.md (stop, 13s)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 50s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.1-pro.r1.md (stop, 209s)
+ok   hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r1.md (stop, 69s)
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro.r1.md (stop, 9s)
+ok   hengyue-fan-wechat-v2.kimi-k3.r1.md (stop, 20s)
+ok   hengyue-supplement-email-v2.deepseek-v4-pro.r1.md (stop, 24s)
+ok   hengyue-audit-response-email-v2.kimi-k3.1-pro.r1.md (stop, 278s)
+ok   hengyue-inspection-followup-email-v1.kimi-k3.r1.md (stop, 12s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 159s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r1.md (stop, 133s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.r1.md (stop, 16s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro.r1.md (stop, 36s)
+FAIL hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r1.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: b748871a-8ca8-40c9-9319-40f1a9732ca3)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-chairman-brief-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: f77f9c58-147f-473b-998d-7bd87e8ecda4)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: b5468788-3818-4fb1-bd8e-0d49ebfa57ed)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-stock-report-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: e8eaa78f-58b3-40be-b6bc-db905300b263)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 65729f84-08e7-4b4e-ac39-e0ba7e818f7c)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 837aadce-f5fc-418d-8fbb-ff13fa6e57ac)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: b358bc7d-5b83-4ab4-8c82-21fa8225f93f)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-wei-question-wechat-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 9b08605b-a238-41fa-9e29-363aad9af34d)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: fe6b4a70-5925-4e12-a5ba-5288fa6aaae6)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-audit-response-email-v2.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: dd4b6c0b-7c97-4fbe-ba77-df15b88ea727)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 73acf893-731b-4164-b3b1-d406e6ac57e7)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-bai-apology-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: b0b9dc46-c065-4bf2-9654-dbba16fd5012)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 99de1f0b-0e72-451b-b286-f1d66660a8d7)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r1.md (stop, 75s)
+FAIL hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 85f009e0-8771-470e-8a89-07d31ccb31c4)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: d12c128e-dbaa-41f1-a6f9-3b75b1a183ee)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cutover-plan-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 88cd6b0a-1e6a-4cb8-847e-7cd639b7e0b4)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 908e1715-ac44-469e-b597-0d1a5f3d8615)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-fan-wechat-v2.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 00161b29-49e1-4a1b-81dc-519fd9ec37e3)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: c526a7ad-f3cd-462e-95aa-6de3842701d4)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-inspection-followup-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: dc30632a-ee9d-4f86-a51e-77e8c709b7cf)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 869cbcf3-b606-4f16-a424-b538c0eb3982)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-mdf-approval-email-v2.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 348f86cd-46b2-4844-b3ae-c4d0f57a5c83)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: f612daf4-4c45-4e02-93b5-ddf832c24ff5)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-supplement-email-v2.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 7bcdcc52-e890-4a8d-b92d-fd65c63bf618)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 238950a6-0819-4e6d-849c-6c3253cd4487)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-wu-performance-email-v1.deepseek-v4-pro.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 2a77960b-51a4-4bb0-8de3-1844749eb8cf)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r2.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: bf59fed4-183e-44fd-802b-a2f14ff75088)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-chairman-brief-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: de735d35-6842-4a7a-ac7e-230834791b25)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: df0ae52c-f46a-4247-a2c4-c430e91e33d7)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-stock-report-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: aee3ad2b-ed43-4b99-8e15-63499e4de3b7)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 4ccc4c7a-5d89-457c-9fc8-b612e6938e22)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 978b8175-5026-4c64-aa55-675f5588dfda)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: ecf7c376-14ce-4f63-a922-b938ed1a47dd)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-wei-question-wechat-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 7e0032e6-c39f-4390-9a0f-5d2f44693a86)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: c915c016-9056-48bb-abdd-f50b45399344)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r1.md (stop, 66s)
+FAIL hengyue-audit-response-email-v2.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 1ff91b79-ddfa-4f51-b7eb-f53942b810a8)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 91cd24f8-3835-4551-8b83-6fe26bbcbf90)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-bai-apology-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 93c15263-8db9-4e8a-aafe-050812141751)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 364307ba-4f0d-4b89-add8-430791b1cc33)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 2e57e2aa-f605-4800-927e-9e8e6a6f2b0f)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r1.md (stop, 122s)
+FAIL hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 0cbdb274-0cb9-4d85-8614-a2727b0bb14b)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cutover-plan-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 2a6fe1b0-5ef7-454c-9421-2fff27b3645c)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-fan-wechat-v2.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 02d862ba-6a08-4424-aaaf-fdc8ec307de9)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: b1298056-c614-421b-8253-eaa0204ebba8)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 57fe5744-eed1-4128-a548-e42ce449f570)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-inspection-followup-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 6de785eb-2aca-46ac-b45d-e0f2ef5ad1fa)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-mdf-approval-email-v2.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 3818114d-2c19-48b2-9279-0c8666cdb647)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: f16e51a6-f017-4ed6-a7c9-84a9ef4f52f3)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: a07a2bca-141e-41e7-8d09-120539e4da6c)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-supplement-email-v2.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 338e7e8f-0254-4da5-94a8-751a4db5057e)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 8d4526ea-66dd-47a7-9951-2dd11765144c)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-wu-performance-email-v1.deepseek-v4-pro.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 2bd06a80-681c-431e-be49-6feed14c3c8c)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r3.md: HTTP 402 {"error":{"message":"Insufficient Balance (request_id: 6b11e70a-af9c-4c4e-9830-2ce32f0ccac5)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-supplement-email-v2.kimi-k3.r1.md (stop, 16s)
+FAIL hengyue-supplement-email-v2.kimi-k3.1-pro.r1.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.r1.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.1-pro.r1.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-chairman-brief-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-chairman-brief-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-stock-report-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-stock-report-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-tan-gift-wechat-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+ok   beizha-wei-question-wechat-v1.kimi-k3.r2.md (stop, 3s)
+FAIL beizha-wei-question-wechat-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-audit-response-email-v2.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-audit-response-email-v2.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-bai-apology-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-bai-apology-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cash-loss-wechat-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cutover-plan-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-fan-wechat-v2.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-fan-wechat-v2.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-inspection-followup-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-mdf-approval-email-v2.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-supplement-email-v2.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-supplement-email-v2.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.1-pro.r2.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-chairman-brief-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-chairman-brief-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-stock-report-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-stock-report-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-tan-gift-wechat-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-wei-question-wechat-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL beizha-wei-question-wechat-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-audit-response-email-v2.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-audit-response-email-v2.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-bai-apology-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-bai-apology-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cash-loss-wechat-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cutover-plan-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-fan-wechat-v2.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-fan-wechat-v2.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-inspection-followup-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-mdf-approval-email-v2.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-supplement-email-v2.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-supplement-email-v2.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+FAIL hengyue-wu-performance-email-v1.kimi-k3.1-pro.r3.md: HTTP 429 {"error":{"message":"Your credit balance is running low for account \u003corg-59218be0ebc24a869940078bb42ff3b0\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_
+ok   hengyue-fan-wechat-v2.kimi-k3.1-pro.r1.md (stop, 147s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r1.md (stop, 168s)

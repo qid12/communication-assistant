@@ -1,0 +1,50 @@
+{
+ "C01": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 3
+ },
+ "C02": {
+  "label": "deepseek-v4-pro",
+  "run": 3
+ },
+ "C03": {
+  "label": "kimi-k3",
+  "run": 1
+ },
+ "C04": {
+  "label": "kimi-k3",
+  "run": 2
+ },
+ "C05": {
+  "label": "kimi-k3.1-pro",
+  "run": 3
+ },
+ "C06": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 2
+ },
+ "C07": {
+  "label": "kimi-k3.1-pro",
+  "run": 2
+ },
+ "C08": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 1
+ },
+ "C09": {
+  "label": "kimi-k3.1-pro",
+  "run": 1
+ },
+ "C10": {
+  "label": "deepseek-v4-pro",
+  "run": 1
+ },
+ "C11": {
+  "label": "deepseek-v4-pro",
+  "run": 2
+ },
+ "C12": {
+  "label": "kimi-k3",
+  "run": 3
+ }
+}

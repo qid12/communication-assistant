@@ -1,0 +1,50 @@
+{
+ "C01": {
+  "label": "sonnet",
+  "run": 2
+ },
+ "C02": {
+  "label": "haiku",
+  "run": 1
+ },
+ "C03": {
+  "label": "haiku",
+  "run": 3
+ },
+ "C04": {
+  "label": "sonnet",
+  "run": 1
+ },
+ "C05": {
+  "label": "sonnet",
+  "run": 3
+ },
+ "C06": {
+  "label": "sonnet-api",
+  "run": 1
+ },
+ "C07": {
+  "label": "haiku",
+  "run": 2
+ },
+ "C08": {
+  "label": "haiku-api",
+  "run": 2
+ },
+ "C09": {
+  "label": "haiku-api",
+  "run": 3
+ },
+ "C10": {
+  "label": "sonnet-api",
+  "run": 3
+ },
+ "C11": {
+  "label": "haiku-api",
+  "run": 1
+ },
+ "C12": {
+  "label": "sonnet-api",
+  "run": 2
+ }
+}

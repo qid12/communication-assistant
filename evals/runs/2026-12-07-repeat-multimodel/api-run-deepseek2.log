@@ -1,0 +1,79 @@
+78 calls
+skip beizha-chairman-brief-email-v1.deepseek-v4-pro.r1.md
+skip beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r1.md
+skip beizha-stock-report-email-v1.deepseek-v4-pro.r1.md
+skip beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r1.md
+skip beizha-tan-gift-wechat-v1.deepseek-v4-pro.r1.md
+skip beizha-wei-question-wechat-v1.deepseek-v4-pro.r1.md
+skip beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r1.md
+skip beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r1.md
+skip hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r1.md
+skip hengyue-audit-response-email-v2.deepseek-v4-pro.r1.md
+skip hengyue-bai-apology-email-v1.deepseek-v4-pro.r1.md
+skip hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r1.md
+skip hengyue-cutover-plan-email-v1.deepseek-v4-pro.r1.md
+skip hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r1.md
+skip hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r1.md
+skip hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r1.md
+skip hengyue-fan-wechat-v2.deepseek-v4-pro.r1.md
+skip hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r1.md
+skip hengyue-inspection-followup-email-v1.deepseek-v4-pro.r1.md
+skip hengyue-mdf-approval-email-v2.deepseek-v4-pro.r1.md
+skip hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r1.md
+skip hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r1.md
+skip hengyue-supplement-email-v2.deepseek-v4-pro.r1.md
+skip hengyue-wu-performance-email-v1.deepseek-v4-pro.r1.md
+skip hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r1.md
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro.r2.md (stop, 15s)
+ok   beizha-stock-report-email-v1.deepseek-v4-pro.r2.md (stop, 6s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r1.md (stop, 87s)
+ok   beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 70s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro.r2.md (stop, 5s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro.r2.md (stop, 2s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r2.md (stop, 50s)
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 147s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro.r2.md (stop, 16s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro.r2.md (stop, 12s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 41s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r2.md (stop, 4s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r2.md (stop, 158s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r2.md (stop, 39s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r2.md (stop, 110s)
+ok   hengyue-fan-wechat-v2.deepseek-v4-pro.r2.md (stop, 5s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro.r2.md (stop, 13s)
+FAIL hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r2.md: empty content (stop)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro.r2.md (stop, 15s)
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro.r2.md (stop, 9s)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 43s)
+ok   hengyue-supplement-email-v2.deepseek-v4-pro.r2.md (stop, 14s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 125s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro.r2.md (stop, 15s)
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r2.md (stop, 179s)
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro.r3.md (stop, 23s)
+ok   hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r2.md (stop, 159s)
+ok   beizha-stock-report-email-v1.deepseek-v4-pro.r3.md (stop, 5s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r2.md (stop, 145s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro.r3.md (stop, 7s)
+ok   beizha-stock-report-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 64s)
+ok   beizha-chairman-brief-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 73s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro.r3.md (stop, 3s)
+ok   beizha-tan-gift-wechat-v1.deepseek-v4-pro-thinking.r3.md (stop, 16s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro.r3.md (stop, 19s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro.r3.md (stop, 9s)
+ok   beizha-wei-question-wechat-v1.deepseek-v4-pro-thinking.r3.md (stop, 57s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro.r3.md (stop, 3s)
+ok   hengyue-bai-apology-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 94s)
+ok   hengyue-cash-loss-wechat-v1.deepseek-v4-pro-thinking.r3.md (stop, 68s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro.r3.md (stop, 14s)
+ok   hengyue-audit-response-email-v2.deepseek-v4-pro-thinking.r3.md (stop, 139s)
+ok   hengyue-fan-wechat-v2.deepseek-v4-pro.r3.md (stop, 5s)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro.r3.md (stop, 2s)
+ok   hengyue-inspection-followup-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 54s)
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro.r3.md (stop, 12s)
+ok   hengyue-cutover-plan-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 84s)
+ok   hengyue-fan-wechat-v2.deepseek-v4-pro-thinking.r3.md (stop, 73s)
+ok   hengyue-supplement-email-v2.deepseek-v4-pro.r3.md (stop, 23s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro.r3.md (stop, 15s)
+ok   hengyue-mdf-approval-email-v2.deepseek-v4-pro-thinking.r3.md (stop, 83s)
+ok   hengyue-wu-performance-email-v1.deepseek-v4-pro-thinking.r3.md (stop, 76s)
+ok   hengyue-supplement-email-v2.deepseek-v4-pro-thinking.r3.md (stop, 119s)

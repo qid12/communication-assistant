@@ -1,0 +1,79 @@
+78 calls
+skip beizha-chairman-brief-email-v1.kimi-k3.r1.md
+skip beizha-tan-gift-wechat-v1.kimi-k3.r1.md
+skip beizha-chairman-brief-email-v1.kimi-k3.1-pro.r1.md
+skip beizha-stock-report-email-v1.kimi-k3.1-pro.r1.md
+skip beizha-stock-report-email-v1.kimi-k3.r1.md
+skip beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r1.md
+skip beizha-wei-question-wechat-v1.kimi-k3.r1.md
+skip beizha-wei-question-wechat-v1.kimi-k3.1-pro.r1.md
+skip hengyue-audit-response-email-v2.kimi-k3.1-pro.r1.md
+skip hengyue-bai-apology-email-v1.kimi-k3.r1.md
+skip hengyue-cash-loss-wechat-v1.kimi-k3.r1.md
+skip hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r1.md
+skip hengyue-cutover-plan-email-v1.kimi-k3.r1.md
+skip hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r1.md
+skip hengyue-fan-wechat-v2.kimi-k3.r1.md
+skip hengyue-fan-wechat-v2.kimi-k3.1-pro.r1.md
+skip hengyue-inspection-followup-email-v1.kimi-k3.r1.md
+skip hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r1.md
+skip hengyue-mdf-approval-email-v2.kimi-k3.r1.md
+skip hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r1.md
+skip hengyue-supplement-email-v2.kimi-k3.r1.md
+skip hengyue-audit-response-email-v2.kimi-k3.r1.md
+skip hengyue-bai-apology-email-v1.kimi-k3.1-pro.r1.md
+ok   hengyue-wu-performance-email-v1.kimi-k3.r1.md (stop, 34s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.r2.md (stop, 31s)
+ok   hengyue-supplement-email-v2.kimi-k3.1-pro.r1.md (stop, 261s)
+ok   beizha-stock-report-email-v1.kimi-k3.r2.md (stop, 7s)
+ok   hengyue-wu-performance-email-v1.kimi-k3.1-pro.r1.md (stop, 296s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.1-pro.r2.md (stop, 236s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.r2.md (stop, 27s)
+skip beizha-wei-question-wechat-v1.kimi-k3.r2.md
+ok   beizha-stock-report-email-v1.kimi-k3.1-pro.r2.md (stop, 176s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r2.md (stop, 161s)
+ok   hengyue-audit-response-email-v2.kimi-k3.r2.md (stop, 29s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.r2.md (stop, 9s)
+ok   beizha-wei-question-wechat-v1.kimi-k3.1-pro.r2.md (stop, 178s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.r2.md (stop, 6s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r2.md (stop, 72s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.1-pro.r2.md (stop, 110s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.r2.md (stop, 15s)
+ok   hengyue-fan-wechat-v2.kimi-k3.r2.md (stop, 19s)
+ok   hengyue-fan-wechat-v2.kimi-k3.1-pro.r2.md (stop, 131s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r2.md (stop, 161s)
+ok   hengyue-inspection-followup-email-v1.kimi-k3.r2.md (stop, 11s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.r2.md (stop, 11s)
+ok   hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r2.md (stop, 72s)
+ok   hengyue-supplement-email-v2.kimi-k3.r2.md (stop, 22s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r2.md (stop, 147s)
+ok   hengyue-wu-performance-email-v1.kimi-k3.r2.md (stop, 38s)
+ok   hengyue-audit-response-email-v2.kimi-k3.1-pro.r2.md (stop, 508s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.r3.md (stop, 15s)
+ok   hengyue-wu-performance-email-v1.kimi-k3.1-pro.r2.md (stop, 185s)
+ok   beizha-stock-report-email-v1.kimi-k3.r3.md (stop, 15s)
+ok   beizha-chairman-brief-email-v1.kimi-k3.1-pro.r3.md (stop, 183s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.r3.md (stop, 25s)
+ok   hengyue-supplement-email-v2.kimi-k3.1-pro.r2.md (stop, 402s)
+ok   beizha-wei-question-wechat-v1.kimi-k3.r3.md (stop, 4s)
+ok   beizha-stock-report-email-v1.kimi-k3.1-pro.r3.md (stop, 150s)
+ok   hengyue-audit-response-email-v2.kimi-k3.r3.md (stop, 31s)
+ok   beizha-tan-gift-wechat-v1.kimi-k3.1-pro.r3.md (stop, 169s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.r3.md (stop, 13s)
+ok   beizha-wei-question-wechat-v1.kimi-k3.1-pro.r3.md (stop, 134s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.r3.md (stop, 29s)
+ok   hengyue-bai-apology-email-v1.kimi-k3.1-pro.r3.md (stop, 133s)
+ok   hengyue-cash-loss-wechat-v1.kimi-k3.1-pro.r3.md (stop, 97s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.r3.md (stop, 9s)
+ok   hengyue-fan-wechat-v2.kimi-k3.r3.md (stop, 13s)
+ok   hengyue-audit-response-email-v2.kimi-k3.1-pro.r3.md (stop, 274s)
+ok   hengyue-inspection-followup-email-v1.kimi-k3.r3.md (stop, 8s)
+ok   hengyue-cutover-plan-email-v1.kimi-k3.1-pro.r3.md (stop, 166s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.r3.md (stop, 10s)
+ok   hengyue-fan-wechat-v2.kimi-k3.1-pro.r3.md (stop, 157s)
+ok   hengyue-supplement-email-v2.kimi-k3.r3.md (stop, 19s)
+ok   hengyue-inspection-followup-email-v1.kimi-k3.1-pro.r3.md (stop, 110s)
+ok   hengyue-wu-performance-email-v1.kimi-k3.r3.md (stop, 18s)
+ok   hengyue-mdf-approval-email-v2.kimi-k3.1-pro.r3.md (stop, 135s)
+ok   hengyue-supplement-email-v2.kimi-k3.1-pro.r3.md (stop, 254s)
+ok   hengyue-wu-performance-email-v1.kimi-k3.1-pro.r3.md (stop, 332s)

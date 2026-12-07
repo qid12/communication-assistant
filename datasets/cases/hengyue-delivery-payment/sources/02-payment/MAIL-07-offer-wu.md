@@ -2,7 +2,7 @@
 
 发送于 2026 年 7 月 22 日 11:00，北京时间。
 
-**发件人** · 林蔚 <wei.lin@tarrowind.com>
+**发件人** · 林蔚 <vivian.lin@tarrowind.com>
 **收件人** · 吴嘉禾（个人邮箱）
 **抄送** · 程以衡 <ethan.cheng@tarrowind.com>；罗振 <ray.luo@tarrowind.com>
 **主题** · 塔风软件（中国）录用通知书 - 吴嘉禾
@@ -31,4 +31,4 @@
 
 林蔚
 人力资源专员 · 塔风软件（中国）有限公司
-wei.lin@tarrowind.com
+vivian.lin@tarrowind.com
