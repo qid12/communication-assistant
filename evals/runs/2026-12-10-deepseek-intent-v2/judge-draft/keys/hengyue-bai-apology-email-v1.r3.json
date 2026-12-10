@@ -1,0 +1,66 @@
+{
+ "C01": {
+  "label": "glm-5.3-flash-intent-v1",
+  "run": 3
+ },
+ "C02": {
+  "label": "sonnet",
+  "run": 3
+ },
+ "C03": {
+  "label": "deepseek-v4-pro-thinking-intent-v1",
+  "run": 3
+ },
+ "C04": {
+  "label": "deepseek-v4-pro-thinking-intent-v2-accept",
+  "run": 3
+ },
+ "C05": {
+  "label": "glm-5.3-flash-intent-v2-accept",
+  "run": 3
+ },
+ "C06": {
+  "label": "haiku",
+  "run": 3
+ },
+ "C07": {
+  "label": "deepseek-v4-pro-intent-v2-accept",
+  "run": 3
+ },
+ "C08": {
+  "label": "deepseek-v4-pro-intent-v2",
+  "run": 3
+ },
+ "C09": {
+  "label": "haiku-intent-v2-accept",
+  "run": 3
+ },
+ "C10": {
+  "label": "deepseek-v4-pro",
+  "run": 3
+ },
+ "C11": {
+  "label": "deepseek-v4-pro-thinking-intent-v2",
+  "run": 3
+ },
+ "C12": {
+  "label": "glm-5.3-flash",
+  "run": 3
+ },
+ "C13": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 3
+ },
+ "C14": {
+  "label": "deepseek-v4-pro-intent-v1",
+  "run": 3
+ },
+ "C15": {
+  "label": "sonnet-intent-v2-accept",
+  "run": 3
+ },
+ "C16": {
+  "label": "glm-5.3-flash-intent-v2",
+  "run": 3
+ }
+}

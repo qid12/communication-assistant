@@ -1,0 +1,26 @@
+{
+ "C01": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 3
+ },
+ "C02": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 1
+ },
+ "C03": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 2
+ },
+ "C04": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 3
+ },
+ "C05": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 1
+ },
+ "C06": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 2
+ }
+}

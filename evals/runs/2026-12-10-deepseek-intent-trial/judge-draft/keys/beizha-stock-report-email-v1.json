@@ -1,0 +1,74 @@
+{
+ "C01": {
+  "label": "deepseek-v4-pro-thinking-intent-accept",
+  "run": 3
+ },
+ "C02": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 2
+ },
+ "C03": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 3
+ },
+ "C04": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 1
+ },
+ "C05": {
+  "label": "deepseek-v4-pro",
+  "run": 2
+ },
+ "C06": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 2
+ },
+ "C07": {
+  "label": "deepseek-v4-pro-intent-accept",
+  "run": 2
+ },
+ "C08": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 3
+ },
+ "C09": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 2
+ },
+ "C10": {
+  "label": "deepseek-v4-pro-intent-accept",
+  "run": 3
+ },
+ "C11": {
+  "label": "deepseek-v4-pro-thinking-intent",
+  "run": 3
+ },
+ "C12": {
+  "label": "deepseek-v4-pro-thinking-intent-accept",
+  "run": 1
+ },
+ "C13": {
+  "label": "deepseek-v4-pro-thinking",
+  "run": 1
+ },
+ "C14": {
+  "label": "deepseek-v4-pro",
+  "run": 3
+ },
+ "C15": {
+  "label": "deepseek-v4-pro-thinking-intent-accept",
+  "run": 2
+ },
+ "C16": {
+  "label": "deepseek-v4-pro-intent-accept",
+  "run": 1
+ },
+ "C17": {
+  "label": "deepseek-v4-pro-intent",
+  "run": 1
+ },
+ "C18": {
+  "label": "deepseek-v4-pro",
+  "run": 1
+ }
+}

@@ -1,0 +1,16 @@
+15 dialogues
+FAIL beizha-stock-report-email-v1.glm-5.3-flash-intent-v2.r1: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 69a1d767-8ad3-4474-ba95-cd2b2ab3e55a)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v2.r1: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 40fbde63-d109-4f57-b6d9-bfbfa8df5a13)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v2.r1: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 8a95d200-6377-4541-8d2a-26c205b9f825)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v2.r1 (table stop, 282s; simuser stop, 2s; draft stop, 134s)
+ok   beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v2.r2 (table stop, 341s; simuser stop, 3s; draft stop, 232s)
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v2.r1 (table stop, 364s; simuser stop, 3s; draft stop, 400s)
+ok   beizha-stock-report-email-v1.glm-5.3-flash-intent-v2.r2 (table stop, 372s; simuser stop, 2s; draft stop, 232s)
+ok   beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v2.r2 (table stop, 413s; simuser stop, 3s; draft stop, 160s)
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v2.r2 (table stop, 396s; simuser stop, 9s; draft stop, 170s)
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v2.r2 (table stop, 294s; simuser stop, 4s; draft stop, 391s)
+ok   beizha-stock-report-email-v1.glm-5.3-flash-intent-v2.r3 (table stop, 288s; simuser stop, 6s; draft stop, 232s)
+ok   beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v2.r3 (table stop, 364s; simuser stop, 4s; draft stop, 383s)
+ok   beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v2.r3 (table stop, 533s; simuser stop, 3s; draft stop, 108s)
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v2.r3 (table stop, 297s; simuser stop, 3s; draft stop, 363s)
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v2.r3 (table stop, 352s; simuser stop, 2s; draft stop, 351s)

@@ -1,0 +1,16 @@
+15 dialogues
+FAIL beizha-stock-report-email-v1.glm-5.3-flash-intent-v1.r1: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: b820a189-6a37-4840-81b0-8a007a0fbd13)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+FAIL beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v1.r1: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 79a8721b-4a66-4f6c-873b-5431333935b3)","type":"insufficient_balance_error","param":null,"code":"insufficient_balance_error"}}
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v1.r1 (table stop, 313s; simuser stop, 4s; draft stop, 102s)
+ok   beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v1.r1 (table stop, 416s; simuser stop, 2s; draft stop, 361s)
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v1.r1 (table stop, 340s; simuser stop, 4s; draft stop, 347s)
+ok   beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v1.r2 (table stop, 399s; simuser stop, 3s; draft stop, 416s)
+ok   beizha-stock-report-email-v1.glm-5.3-flash-intent-v1.r2 (table stop, 417s; simuser stop, 2s; draft stop, 349s)
+ok   beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v1.r2 (table stop, 365s; simuser stop, 8s; draft stop, 352s)
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v1.r2 (table stop, 403s; simuser stop, 3s; draft stop, 196s)
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v1.r2 (table stop, 317s; simuser stop, 2s; draft stop, 368s)
+ok   beizha-chairman-brief-email-v1.glm-5.3-flash-intent-v1.r3 (table stop, 363s; simuser stop, 18s; draft stop, 345s)
+ok   beizha-stock-report-email-v1.glm-5.3-flash-intent-v1.r3 (table stop, 422s; simuser stop, 7s; draft stop, 113s)
+ok   beizha-tan-gift-wechat-v1.glm-5.3-flash-intent-v1.r3 (table stop, 285s; simuser stop, 2s; draft stop, 160s)
+ok   hengyue-bai-apology-email-v1.glm-5.3-flash-intent-v1.r3 (table stop, 262s; simuser stop, 4s; draft stop, 126s)
+ok   hengyue-cutover-plan-email-v1.glm-5.3-flash-intent-v1.r3 (table stop, 228s; simuser stop, 2s; draft stop, 196s)

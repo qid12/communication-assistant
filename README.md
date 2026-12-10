@@ -6,11 +6,12 @@
 
 ## 当前进度
 
-仓库已收录项目设计、评估规则和一套全合成示例。核心 Skill、案例生成 Skill 和评估 Skill 均处于待实现阶段。
+仓库已收录项目设计、评估规则和一套全合成示例。意图对齐 Skill（commu-intent）已完成第二版，并在 5 道题上做了对照测试（[结果](evals/runs/2026-12-10-deepseek-intent-v2/scores.md)），核心 Skill 的起草阶段、案例生成 Skill 和评估 Skill 处于待实现阶段。
 
 | 目录 | 内容 |
 | --- | --- |
 | [skills/communication-assistant](skills/communication-assistant/) | 核心 Skill 的输入、输出和行为约定 |
+| [skills/commu-intent](skills/commu-intent/) | 起草前与用户对齐沟通意图：对象、期望结果、为什么是 TA、边界、核心信息 |
 | [skills/mock-company](skills/mock-company/) | 模拟公司、同事和工作记录的生成流程设计 |
 | [skills/communication-eval](skills/communication-eval/) | 测试题、评分规则和评审流程设计 |
 | [datasets/cases](datasets/cases/) | 可供开发和评估复用的合成案例 |
